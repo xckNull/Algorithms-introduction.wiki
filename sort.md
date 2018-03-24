@@ -8,7 +8,7 @@
 
 伪代码： for i=1 to Array.lengthtarget = Array[i];j = i;while j>0 && Array[j-1]>targetArray[j] = Array[j-1];j--;Array[j]=target;
 
-插入排序
+冒泡排序
 
 算法描述：
 
